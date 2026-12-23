@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lost & Found Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+
+    <h1>Lost & Found Portal</h1>
+
+    <p>College Campus Notice Board</p>
+
+</header>
+
+
+<section class="toolbar">
+
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Search item..."
+    >
+
+    <select id="statusFilter">
+
+        <option value="all">All</option>
+
+        <option value="lost">Lost</option>
+
+        <option value="found">Found</option>
+
+    </select>
+
+    <button id="openModal">
+
+        + Add Item
+
+    </button>
+
+</section>
+
+
+
+<section id="board" class="board">
+
+</section>
+
+
+
+<!-- Modal -->
+
+<div id="overlay" class="overlay">
+
+    <div class="modal">
+
+        <span id="closeModal">&times;</span>
+
+        <h2>Add New Item</h2>
+
+        <div class="type-buttons">
+
+            <button
+                class="type active"
+                data-type="lost">
+
+                Lost
+
+            </button>
+
+            <button
+                class="type"
+                data-type="found">
+
+                Found
+
+            </button>
+
+        </div>
+
+        <input
+            type="text"
+            id="f-title"
+            placeholder="Item Name"
+        >
+
+        <textarea
+            id="f-desc"
+            placeholder="Description">
+        </textarea>
+
+        <input
+            type="text"
+            id="f-location"
+            placeholder="Location"
+        >
+
+        <input
+            type="date"
+            id="f-date"
+        >
+
+        <input
+            type="text"
+            id="f-contact"
+            placeholder="Contact Number or Email"
+        >
+
+        <div class="modal-buttons">
+
+            <button id="cancelModal">
+
+                Cancel
+
+            </button>
+
+            <button id="submitModal">
+
+                Submit
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<div id="toast" class="toast"></div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
